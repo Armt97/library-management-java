@@ -1,0 +1,24 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ / IntelliJ / Eclipse
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+bin/
+
+# macOS
+.DS_Store
+
+# Package outputs
+*.jar
+*.war
+*.ear
+
+# Backup
+*~
